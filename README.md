@@ -1,8 +1,15 @@
 <img src="./assets/topo.svg" width="100%" alt="Luís Henrique. Dados e Inteligência Artificial.">
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/luishcarvalho/"><img src="./assets/linkedin.svg" height="38" alt="LinkedIn"></a>&nbsp;
+  <a href="http://lattes.cnpq.br/4747378646606309"><img src="./assets/lattes.svg" height="38" alt="Currículo Lattes"></a>&nbsp;
+  <a href="https://github.com/luishcarvalho/luishcarvalho/blob/main/cv_ptbr.pdf"><img src="./assets/cv-pt.svg" height="38" alt="Currículo em português (PDF)"></a>&nbsp;
+  <a href="https://github.com/luishcarvalho/luishcarvalho/blob/main/cv_en.pdf"><img src="./assets/cv-en.svg" height="38" alt="Resume in English (PDF)"></a>
+</p>
+
 MSc em Ciência da Computação, com pesquisa em detecção de vulnerabilidades em contratos inteligentes usando LLMs. Trabalho com Python, RAG, NLP e modelagem de dados.
 
-Minas Gerais, Brasil. [LinkedIn](https://www.linkedin.com/in/luishcarvalho/) | [Lattes](http://lattes.cnpq.br/4747378646606309)
+Minas Gerais, Brasil.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/orbitas-dark.svg">
