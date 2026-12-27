@@ -2,7 +2,7 @@
 
 MSc em Ciência da Computação, com pesquisa em detecção de vulnerabilidades em contratos inteligentes usando LLMs. Trabalho com Python, RAG, NLP e modelagem de dados.
 
-Minas Gerais, Brasil. Aberto a oportunidades em Dados e IA. [LinkedIn](https://www.linkedin.com/in/luishcarvalho/) | [Lattes](http://lattes.cnpq.br/4747378646606309)
+Minas Gerais, Brasil. [LinkedIn](https://www.linkedin.com/in/luishcarvalho/) | [Lattes](http://lattes.cnpq.br/4747378646606309)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/orbitas-dark.svg">
